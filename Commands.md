@@ -9,7 +9,7 @@ commands
    L subgroupedcommand.js
 ```
 * You can run a command from the root with `example`
-* You can run a command from a subgroup with `subgroup subgroupedcommand.js`
+* You can run a command from a subgroup with `subgroup subgroupedcommand`
 
 ## Example Command
 From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/example.js)
