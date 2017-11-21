@@ -19,7 +19,7 @@ module.exports = {
 :-----:|:-----:|:------
 `help`|String|Help text to be displayed.
 `args`|String Array|Arguments to be displayed.
-`preq`|String Array|Prerequisites required to run command. List of [[Commands|prerequisite-flags]].
+`preq`|String Array|Prerequisites required to run command.
 `perm`|String Array|Permissions required to run command. Uses discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
 `run`|Function|The command's run action.
 
