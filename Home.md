@@ -4,4 +4,8 @@ The base bot framework used to run the BanG Dream! data-viewer bot. Built with N
 
 To start an instance of the bot, clone this repository using:
 
-`git clone https://github.com/LeNitrous/kokoro.git`
+`git clone https://github.com/LeNitrous/kokoro-base.git`
+
+Then run an instance using:
+
+`node kokoro`
