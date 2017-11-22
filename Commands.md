@@ -16,9 +16,9 @@ From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/examp
 ```js
 module.exports = {
     help: 'Example Command',
-    args: ['pong', 'pang'],
-    preq: ['DMChatOnly', 'ServerOnly', 'BotOwnerOnly', 'HasElevatedPerms', 'ServerOwnerOnly'],
-    perm: ["MANAGE_CHANNELS"],
+    args: [''],
+    preq: [''],
+    perm: [''],
     run: (bot, msg, args) => {
         msg.channel.send('Hello World!');
     }
