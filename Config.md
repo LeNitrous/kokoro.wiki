@@ -3,17 +3,19 @@ The configuration file is not currently included in the repository but can be ge
 ```json
 {
  "token": "",
- "owner": "",
+ "owner": [""],
+ "peaceful": false,
  "prefix": "]",
  "reply": {
-   "SITUATION": "Message"
+   "EVENT": "Message"
  }
 };
 ```
 
 * `token` - A string that requires your bot's [token](https://discordapp.com/developers/applications/me).
-* `owner` - A string number that requires your client id.
+* `owner` - A string array that requires your client id.
+* `peaceful` - A boolean to tell how aggressive the bot will deal with commands.
 * `prefix` - A string used to know a command is issued.
 * `reply` - A string used to send a message when a situation occurs.
-  * `SITUATION` - A situation
+  * `EVENT` - A situation.
   * `Message` - The message that the bot sends to a channel.
