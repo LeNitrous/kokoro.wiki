@@ -15,6 +15,7 @@ commands
 From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/example.js)
 ```js
 module.exports = {
+    name: 'Example',
     help: 'Example Command',
     args: [''],
     preq: [''],
@@ -28,6 +29,7 @@ module.exports = {
 ### Command Properties
 **Key**|**Value Type**|**Value Description**
 :-----:|:-----:|:------
+`name`|String|Name to be displayed.
 `help`|String|Help text to be displayed.
 `args`|String Array|Arguments to be displayed.
 `preq`|String Array|Prerequisites required to run command.
