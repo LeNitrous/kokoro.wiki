@@ -1,4 +1,4 @@
-To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name. To create a new subgroup, make a new directory with the directory's name being the subgroup's name. Files and directory names should never have a whitespace.
+To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name. To create a new subgroup, make a new directory with the directory's name being the subgroup's name and json file with the subgroup folder's name for metadata. Files and directory names should never have a whitespace.
 
 ## Command Tree Structure
 The commands are structured as is:
@@ -6,6 +6,7 @@ The commands are structured as is:
 commands
  L example.js
  L subgroup
+   L subgroup.json
    L subgroupedcommand.js
 ```
 * You can run a command from the root with `example`
@@ -50,3 +51,17 @@ The run action receives 3 arguments:
 * `bot` - The bot instance being run
 * `msg` - The [Message Object](https://discord.js.org/#/docs/main/stable/class/Message)
 * `args` - The arguments in String Array being passed down from a command
+
+## Example Subgroup JSON
+```json
+{
+    name: 'Example Subgroup',
+    desc: 'Meaningful description'
+}
+```
+
+### Subgroup JSON Properties
+**Key**|**Value Type**|**Value Description**
+:-----:|:-----:|:------
+`name`|String|Name to be displayed.
+`desc`|String|Description text to be displayed.
