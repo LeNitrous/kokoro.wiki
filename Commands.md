@@ -1,4 +1,4 @@
-To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name. To create a new subgroup, make a new directory with the directory's name being the subgroup's name and json file with the subgroup folder's name for metadata. Files and directory names should never have a whitespace.
+To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name. To create a new subgroup, make a new directory with the directory's name being the subgroup's name and json file with the subgroup folder's name for metadata. Files and directory names should **never** have a whitespace while file names should **never** have the same name as their subdirectory name to avoid confusion.
 
 ## Command Tree Structure
 The commands are structured as is:
@@ -55,8 +55,8 @@ The run action receives 3 arguments:
 ## Example Subgroup JSON
 ```json
 {
-    name: 'Example Subgroup',
-    desc: 'Meaningful description'
+    "name": "Example Subgroup",
+    "desc": "Meaningful description"
 }
 ```
 
