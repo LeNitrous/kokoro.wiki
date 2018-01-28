@@ -17,7 +17,8 @@ From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/examp
 ```js
 module.exports = {
     name: 'Example',
-    help: 'Example Command',
+    desc: 'Example Command',
+    help" 'Example Command',
     args: [''],
     preq: [''],
     perm: [''],
@@ -31,20 +32,12 @@ module.exports = {
 **Key**|**Value Type**|**Value Description**
 :-----:|:-----:|:------
 `name`|String|Name to be displayed.
-`help`|String|Help text to be displayed.
+`desc`|String|Description to be displayed.
+`help`|String|Full help text to be displayed in "help" command.
 `args`|String Array|Arguments to be displayed.
 `preq`|String Array|Prerequisites required to run command.
-`perm`|String Array|Permissions required to run command. Uses discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
+`perm`|String Array|Permissions required to run command.
 `run`|Function|The command's run action.
-
-### Prerequisite Flags
-**Prerequisite Flag**|**Description**
-:-----:|:------
-`DMChatOnly`|Run command only in Direct Messages.
-`ServerOnly`|Run command only in Guild Channels.
-`BotOwnerOnly`|Run command only for bot owner as defined in `config.js`
-`HasElevatedPerms`|Run command only for users who have Permission Flags under `perm`
-`ServerOwnerOnly`|Run command only for guild owner.
 
 ### Run Action
 The run action receives 3 arguments:
@@ -56,7 +49,9 @@ The run action receives 3 arguments:
 ```json
 {
     "name": "Example Subgroup",
-    "desc": "Meaningful description"
+    "desc": "Meaningful description",
+    "preq": [],
+    "perm": [],
 }
 ```
 
@@ -65,3 +60,17 @@ The run action receives 3 arguments:
 :-----:|:-----:|:------
 `name`|String|Name to be displayed.
 `desc`|String|Description text to be displayed.
+`preq`|String|Parent Prerequisites to inherit to children.
+`perm`|String|Parent Permissions to inherit to children.
+
+### Prerequisite Flags
+**Prerequisite Flag**|**Description**
+:-----:|:------
+`DMChatOnly`|Run command only in Direct Messages.
+`ServerOnly`|Run command only in Guild Channels.
+`BotOwnerOnly`|Run command only for bot owner as defined in `config.js`
+`HasElevatedPerms`|Run command only for users who have Permission Flags under `perm`
+`ServerOwnerOnly`|Run command only for guild owner.
+
+### Permissions
+All permissions are based off on discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
