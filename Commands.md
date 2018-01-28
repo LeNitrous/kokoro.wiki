@@ -45,23 +45,5 @@ The run action receives 3 arguments:
 * `msg` - The [Message Object](https://discord.js.org/#/docs/main/stable/class/Message)
 * `args` - The arguments in String Array being passed down from a command
 
-## Example Subgroup JSON
-```json
-{
-    "name": "Example Subgroup",
-    "desc": "Meaningful description",
-    "preq": [],
-    "perm": [],
-}
-```
-
-### Subgroup JSON Properties
-**Key**|**Value Type**|**Value Description**
-:-----:|:-----:|:------
-`name`|String|Name to be displayed.
-`desc`|String|Description text to be displayed.
-`preq`|String|Parent Prerequisites to inherit to children.
-`perm`|String|Parent Permissions to inherit to children.
-
 ### Permissions
 All permissions are based off on discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
