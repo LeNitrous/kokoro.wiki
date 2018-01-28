@@ -32,6 +32,3 @@ The run action receives 3 arguments:
 * `bot` - The bot instance being run
 * `msg` - The [Message Object](https://discord.js.org/#/docs/main/stable/class/Message)
 * `args` - The arguments in String Array being passed down from a command
-
-### Permissions
-All permissions are based off on discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
