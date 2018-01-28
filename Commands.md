@@ -1,16 +1,4 @@
-To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name. To create a new subgroup, make a new directory with the directory's name being the subgroup's name and json file with the subgroup folder's name for metadata. Files and directory names should **never** have a whitespace while file names should **never** have the same name as their subdirectory name to avoid confusion.
-
-## Command Tree Structure
-The commands are structured as is:
-```
-commands
- L example.js
- L subgroup
-   L subgroup.json
-   L subgroupedcommand.js
-```
-* You can run a command from the root with `example`
-* You can run a command from a subgroup with `subgroup subgroupedcommand`
+Commands are used to instantiate a task. To create a new command, make a new JavaScript file under `commands` directory with the file name being the command's name.
 
 ## Example Command
 From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/example.js)
