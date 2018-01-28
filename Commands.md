@@ -63,14 +63,5 @@ The run action receives 3 arguments:
 `preq`|String|Parent Prerequisites to inherit to children.
 `perm`|String|Parent Permissions to inherit to children.
 
-### Prerequisite Flags
-**Prerequisite Flag**|**Description**
-:-----:|:------
-`DMChatOnly`|Run command only in Direct Messages.
-`ServerOnly`|Run command only in Guild Channels.
-`BotOwnerOnly`|Run command only for bot owner as defined in `config.js`
-`HasElevatedPerms`|Run command only for users who have Permission Flags under `perm`
-`ServerOwnerOnly`|Run command only for guild owner.
-
 ### Permissions
 All permissions are based off on discord.js [Permission Flags](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
