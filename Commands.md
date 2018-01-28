@@ -18,7 +18,7 @@ From [example.js](https://github.com/LeNitrous/kokoro/blob/master/commands/examp
 module.exports = {
     name: 'Example',
     desc: 'Example Command',
-    help" 'Example Command',
+    help: 'Example Command',
     args: [''],
     preq: [''],
     perm: [''],
