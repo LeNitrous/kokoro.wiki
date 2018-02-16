@@ -1,3 +1,5 @@
+**This wiki is highly outdated!**
+
 Welcome to the Kokoro Bot wiki!
 
 The base bot framework used to run the BanG Dream! data-viewer bot. Built with Node.js and Discord.js with a built-in command handler support that supports sub-command grouping.
